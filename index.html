@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ARENA GAME SMPN 11 SAMARINDA</title>
+  <meta name="description"
+    content="Pameran Game Pemrograman Siswa Kelas 9 SMP Negeri 11 Samarinda. Diprogram dengan Scratch &amp; PictoBlox.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=JetBrains+Mono:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="zelda-theme">
+
+  <!-- Floating Sky Motes Canvas -->
+  <canvas id="zelda-canvas"></canvas>
+  <canvas id="confetti-canvas"></canvas>
+
+  <div class="zelda-wrapper">
+
+    <!-- Compact Top Navbar -->
+    <header class="main-navbar">
+      <a class="nav-brand" href="#" data-nav="catalog" title="Beranda Arena Game">
+        <img class="school-logo"
+          src="https://smpn11samarinda.sch.id/uploads/school-logos/2CN4crc7PPf9Q4JgInD2XLOBF3x21ekhlnggoga1.png"
+          alt="Logo SMPN 11" width="34" height="34">
+        <div class="brand-text">
+          <span class="school-name">SMPN 11 SAMARINDA</span>
+          <strong class="portal-title">ARENA GAME</strong>
+        </div>
+      </a>
+
+      <div class="nav-controls">
+        <button type="button" id="btn-sound" class="btn-compact btn-sound" title="Toggle Suara">
+          <i class="fa-solid fa-volume-high" id="sound-icon"></i>
+        </button>
+        <button type="button" id="btn-random" class="btn-compact btn-random" title="Pilih Game Acak">
+          <span>Acak Game</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ============ VIEW 1: KATALOG UTAMA ============ -->
+    <section id="view-catalog" class="view is-active" aria-label="Menu Pilihan Game">
+
+      <!-- Hero Section with Clean Text & Mentor Highlight -->
+      <div class="hero-compact">
+        <h2 class="hero-title">
+          PILIH &amp; MAINKAN <span class="highlight-blue">GAME</span> <span class="highlight-gold">FAVORITMU</span>
+        </h2>
+
+        <div class="hero-date-badge">
+          <i class="fa-regular fa-calendar-check" style="color: var(--zelda-teal);"></i> 23 Agustus 2026
+        </div>
+
+        <p class="hero-description">
+          Kumpulan karya game pemrograman visual block coding (Scratch &amp; PictoBlox) siswa-siswi Kelas 9 SMPN 11
+          Samarinda.
+        </p>
+
+        <p class="mentor-highlight-line">
+          Guru Pengampu: <span class="mentor-gold-highlight">Nur Syamsu Wais Al Qorni, S.Kom, Gr.</span>
+        </p>
+      </div>
+
+      <!-- Class Filter Dropdown -->
+      <div class="filter-dropdown-wrap">
+        <label for="class-select" class="filter-label">
+          <i class="fa-solid fa-filter" style="color: var(--zelda-teal);"></i> Filter Kelas:
+        </label>
+        <select id="class-select" class="class-dropdown">
+          <!-- Injected dynamically by JS -->
+        </select>
+      </div>
+
+      <!-- Games Grid -->
+      <div id="grid" class="games-grid">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="empty" class="empty-box" hidden>
+        <div class="empty-icon">👾</div>
+        <h3>Game Tidak Ditemukan</h3>
+        <p>Coba kata kunci lain atau klik "Semua Kelas".</p>
+        <button type="button" id="btn-reset" class="btn-compact btn-random">Tampilkan Semua Game</button>
+      </div>
+
+    </section>
+
+    <!-- ============ VIEW 2: GAME THEATER ============ -->
+    <section id="view-game" class="view" aria-label="Layar Main Game">
+
+      <!-- Top Action Bar -->
+      <div class="theater-topbar">
+        <button type="button" class="btn-compact btn-back" data-nav="catalog">
+          <i class="fa-solid fa-arrow-left"></i>
+          <span>Kembali</span>
+        </button>
+
+        <div class="theater-title" id="game-title">
+          <!-- Injected by JS -->
+        </div>
+
+        <div class="theater-step-actions">
+          <button type="button" id="btn-prev" class="btn-compact btn-step" title="Game Sebelumnya">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button type="button" id="btn-next" class="btn-compact btn-step" title="Game Berikutnya">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Tabs (Game vs Tim) -->
+      <div class="tabs-nav">
+        <button type="button" id="tab-btn-play" class="tab-item active" onclick="switchTheaterTab('play')">
+          <i class="fa-solid fa-gamepad"></i> Game
+        </button>
+        <button type="button" id="tab-btn-info" class="tab-item" onclick="switchTheaterTab('info')">
+          <i class="fa-solid fa-users-gear"></i> Tim &amp; Cara Main
+        </button>
+      </div>
+
+      <!-- TAB 1: Game Screen -->
+      <div id="panel-play" class="tab-content active">
+        <!-- Engine Switcher -->
+        <div class="engine-bar" id="engine-bar-wrapper">
+          <div class="engine-pills" id="engine-switch">
+            <!-- Injected by JS -->
+          </div>
+          <div class="engine-tools">
+            <button type="button" id="btn-reload" class="btn-compact btn-tool" title="Reload Game">
+              <i class="fa-solid fa-rotate-right"></i>
+            </button>
+            <button type="button" id="btn-fullscreen" class="btn-compact btn-tool" title="Layar Penuh">
+              <i class="fa-solid fa-expand"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Game Screen Bezel -->
+        <div class="game-screen-bezel">
+          <div class="game-stage" id="stage">
+            <!-- Iframe / Offsite view injected dynamically -->
+          </div>
+        </div>
+
+        <!-- Virtual Gamepad / Mobile Keypad -->
+        <div id="virtual-gamepad" class="virtual-gamepad">
+          <div class="gamepad-header">
+            <div class="gamepad-label">
+              <i class="fa-solid fa-gamepad" style="color: var(--zelda-teal);"></i>
+              <strong>Keypad Kontrol Layar Sentuh</strong>
+            </div>
+            <div class="gamepad-mode-switch">
+              <button type="button" class="btn-pad-mode active" data-pad-mode="dual" title="Mode Dual (Panah + WASD)">
+                Dual (Panah + WASD)
+              </button>
+              <button type="button" class="btn-pad-mode" data-pad-mode="arrows" title="Mode Panah (Arrow Keys)">
+                Panah
+              </button>
+              <button type="button" class="btn-pad-mode" data-pad-mode="wasd" title="Mode WASD">
+                WASD
+              </button>
+            </div>
+          </div>
+
+          <div class="gamepad-controls-layout">
+            <!-- Directional D-Pad -->
+            <div class="dpad-wrapper">
+              <button type="button" class="vkey-btn dpad-key dpad-up" data-vkey="up" aria-label="Atas">
+                <i class="fa-solid fa-caret-up"></i>
+                <span class="vkey-tag">W / ▲</span>
+              </button>
+              <div class="dpad-middle-row">
+                <button type="button" class="vkey-btn dpad-key dpad-left" data-vkey="left" aria-label="Kiri">
+                  <i class="fa-solid fa-caret-left"></i>
+                  <span class="vkey-tag">A / ◀</span>
+                </button>
+                <div class="dpad-hub">
+                  <i class="fa-solid fa-arrows-up-down-left-right"></i>
+                </div>
+                <button type="button" class="vkey-btn dpad-key dpad-right" data-vkey="right" aria-label="Kanan">
+                  <i class="fa-solid fa-caret-right"></i>
+                  <span class="vkey-tag">D / ▶</span>
+                </button>
+              </div>
+              <button type="button" class="vkey-btn dpad-key dpad-down" data-vkey="down" aria-label="Bawah">
+                <i class="fa-solid fa-caret-down"></i>
+                <span class="vkey-tag">S / ▼</span>
+              </button>
+            </div>
+
+            <!-- Action Buttons (Space / Action / Jump) -->
+            <div class="vaction-wrapper">
+              <button type="button" class="vkey-btn vaction-space" data-vkey="space" aria-label="Spasi">
+                <i class="fa-solid fa-hand-pointer"></i>
+                <span class="vaction-title">SPASI / AKSI</span>
+                <span class="vaction-sub">(Space / Lompat / Tembak)</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: Tim & Cara Main -->
+      <div id="panel-info" class="tab-content">
+        <div class="info-split-grid">
+          <!-- Tim -->
+          <div class="info-card">
+            <h3 class="info-heading">
+              <i class="fa-solid fa-users" style="color: #0284c7;"></i> Tim Pengembang
+            </h3>
+            <div id="game-team" class="roster-box">
+              <!-- Injected by JS -->
+            </div>
+          </div>
+
+          <!-- Petunjuk -->
+          <div class="info-card">
+            <h3 class="info-heading">
+              <i class="fa-solid fa-book-open" style="color: #10b981;"></i> Cara Bermain
+            </h3>
+            <div class="desc-box" id="game-desc">
+              <!-- Injected by JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+      <p class="copyright">© 2026 Virtual Lab Pemrograman Game • SMP Negeri 11 Samarinda</p>
+      <p class="footer-mentor-text">Guru Pengampu: <strong>Nur Syamsu Wais Al Qorni, S.Kom, Gr.</strong></p>
+    </footer>
+
+  </div>
+
+  <!-- Embedded Audio Element -->
+  <audio id="bgm-player" src="backsound.mp3" loop preload="auto"></audio>
+
+  <!-- Floating Music Player -->
+  <div id="floating-music-player" class="floating-music-bar" title="Klik untuk memutar / jeda musik">
+    <div class="music-disc-icon" id="music-disc">
+      <i class="fa-solid fa-compact-disc"></i>
+    </div>
+    <div class="music-info-group">
+      <span class="music-status-tag" id="music-status-text">Musik Latar</span>
+      <strong class="music-track-title">Epidemic Sound BGM</strong>
+    </div>
+    <button type="button" id="btn-toggle-bgm" class="btn-music-play" aria-label="Play atau Pause Musik">
+      <i class="fa-solid fa-play" id="music-play-icon"></i>
+    </button>
+  </div>
+
+  <!-- Scripts -->
+  <script src="sound.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>

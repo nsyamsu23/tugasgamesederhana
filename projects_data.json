@@ -1,0 +1,1144 @@
+[
+  {
+    "id": 1,
+    "timestamp": "8/16/2026 18:30:43",
+    "kelas": "9A",
+    "kelompok": "Kelompok Bumblebee",
+    "ketua": "Nurma Elisya Mukarromah",
+    "anggota": [
+      "Khairunnisa Nurjannah Hatuwe",
+      "Stefani Vivia Tamangkoa",
+      "Atikah Salsabila"
+    ],
+    "link": "https://pictoblox.page.link/FBVP4yrQ8Zvkg9TX9",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "Game tangkap buah apel, jeruk, pisang",
+    "suggested_filename": "Kelas 9A - Kelompok Bumblebee (Nurma Elisya Mukarromah).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209A%20-%20Kelompok%20Bumblebee%20(Nurma%20Elisya%20Mukarromah).html"
+  },
+  {
+    "id": 2,
+    "timestamp": "8/16/2026 17:32:07",
+    "kelas": "9B",
+    "kelompok": "flipflop",
+    "ketua": "Ikram yakub",
+    "anggota": [
+      "Charles orlando tandi",
+      "Herlina budi pratiwi",
+      "Tiara sebriana"
+    ],
+    "link": "https://pictoblox.page.link/FYWJFpyeSD1DH4iw6",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "kami membuat game: Hungry Shark\naturan/cara main: \n- pemain cukup menekan dan menggerakkkan ikan hiu yang ada\n- hiu tersebut harus memakan ikan-ikan kecil untuk mendapatkan 1 poin\n- hiu tidak boleh mengenai ubur-ubur dan ikan buntal, jika kena ubur-ubur atau ikan buntal maka hiu akan mati dan permainan selesai\n- jika ingin merubah bentuk posisi ikan hiu, pemain cukup menggeser ikan hiu ke dinding kanan dan kiri sesuai arah yang diinginkan",
+    "suggested_filename": "Kelas 9B - flipflop (Ikram yakub).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209B%20-%20flipflop%20(Ikram%20yakub).html"
+  },
+  {
+    "id": 3,
+    "timestamp": "8/18/2026 13:52:12",
+    "kelas": "9B",
+    "kelompok": "4",
+    "ketua": "alvinodimasprasetya",
+    "anggota": [],
+    "link": "https://pictoblox.page.link/fqa2wr63DQ94W56Q9",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "Game Penalti Sepak Bola (Penalty Shootout).\n\nCara Bermain:\n- Bola bergerak bolak-balik di bawah secara otomatis.\n- Tekan tombol **Spasi**, **Panah Atas (↑)**, atau **Klik/Tap Layar** untuk menendang bola ke arah gawang.\n- Hindari kiper Casey agar bola masuk (GOAL!).\n- Game akan terus berjalan dan menghitung skor Bola Masuk dan Bola Keluar secara otomatis.",
+    "suggested_filename": "Kelas 9B - 4 (alvinodimasprasetya).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209B%20-%204%20(alvinodimasprasetya).html"
+  },
+  {
+    "id": 4,
+    "timestamp": "8/20/2026 9:29:28",
+    "kelas": "9B",
+    "kelompok": "Spaceman",
+    "ketua": "Ahmad reza kurniawan",
+    "anggota": [
+      "Angellica calistyn luden",
+      "Eka susantyningsih",
+      "Batara kinaya prambanan"
+    ],
+    "link": "https://pictoblox.page.link/gN3vUnKyTNvsTrWg9",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "Game Tangkap Apel (Apple Catcher).\n\nCara Bermain:\n- Gerakkan mangkok ke kiri dan kanan untuk menangkap apel yang berjatuhan.\n- Kontrol Keyboard: Gunakan tombol Panah Kiri/Kanan (←/→) atau tombol A / D.\n- Kontrol Mouse / Sentuh: Klik dan geser (drag) mangkok ke posisi apel.\n- Tangkap apel sebanyak mungkin dan hindari apel jatuh menyentuh garis merah!",
+    "suggested_filename": "Kelas 9B - Spaceman (Ahmad reza kurniawan).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209B%20-%20Spaceman%20(Ahmad%20reza%20kurniawan).html"
+  },
+  {
+    "id": 5,
+    "timestamp": "8/20/2026 22:25:05",
+    "kelas": "9B",
+    "kelompok": "SAGA",
+    "ketua": "Qaizher arfa faeyza pamungkas",
+    "anggota": [
+      "Ahmad Aldi Rahman",
+      "Ghina syifa rahayu",
+      "Syilla Aprilia zulfa"
+    ],
+    "link": "https://pictoblox.page.link/bVCLx3nToJuQbrpY6",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "Game Ular Pemburu Apel (Snake Game).\n\nCara Bermain:\n- Kendalikan ular untuk memakan apel merah sebanyak-banyaknya.\n- Setiap memakan apel, tubuh ular akan bertambah panjang.\n- Kontrol: Gunakan tombol Panah (↑ / ↓ / ← / →) atau tombol W / A / S / D.\n- Hindari menabrak dinding tepi layar agar tidak Game Over!",
+    "suggested_filename": "Kelas 9B - SAGA (Qaizher arfa faeyza pamungkas).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209B%20-%20SAGA%20(Qaizher%20arfa%20faeyza%20pamungkas).html"
+  },
+  {
+    "id": 6,
+    "timestamp": "8/21/2026 7:16:46",
+    "kelas": "9B",
+    "kelompok": "SPL(smart peopel it",
+    "ketua": "vincent christian meydra khosasi",
+    "anggota": [
+      "rifki",
+      "alika",
+      "barbara"
+    ],
+    "link": "https://pictoblox.page.link/HyoXfVZ7BpopXVd48",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "bila yang memantul secara acak ke berbagai arah",
+    "suggested_filename": "Kelas 9B - SPL(smart peopel it (vincent christian meydra khosasi).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209B%20-%20SPL(smart%20peopel%20it%20(vincent%20christian%20meydra%20khosasi).html"
+  },
+  {
+    "id": 7,
+    "timestamp": "8/21/2026 18:29:00",
+    "kelas": "9B",
+    "kelompok": "TUNGTUNG",
+    "ketua": "Imanuel Duta Pasassa",
+    "anggota": [
+      "Ghali Rezai Pati Ahmad",
+      "Umar Zaid Ramadhan",
+      "Vino Ivander Leonard",
+      "M. Fadel"
+    ],
+    "link": "https://pictoblox.page.link/sXj79YSJvy3jDviUA",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "Hungry Shark",
+    "suggested_filename": "Kelas 9B - TUNGTUNG (Imanuel Duta Pasassa).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209B%20-%20TUNGTUNG%20(Imanuel%20Duta%20Pasassa).html"
+  },
+  {
+    "id": 8,
+    "timestamp": "8/17/2026 14:04:26",
+    "kelas": "9C",
+    "kelompok": "Black Feast",
+    "ketua": "Fawwaz mulya rohim",
+    "anggota": [
+      "Ahmad Haikal Aditiya",
+      "Raffa adhi saputra",
+      "Fransisco lano dasilva",
+      "Kristiano fila maran wotan"
+    ],
+    "link": "https://pictoblox.page.link/M8WXoU1q2FTP95m48",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "Game ini adalah game menembak kelelawar yang dibuat menggunakan PictoBlox. Kelelawar muncul dari bawah layar dan bergerak ke atas. Pemain mengarahkan Aim menggunakan mouse lalu menembak kelelawar dengan klik. Setiap kelelawar yang berhasil ditembak akan menambah 1 score dan menghilang. Jika kelelawar menyentuh Line di atas, permainan berakhir dan muncul Game Over.",
+    "suggested_filename": "Kelas 9C - Black Feast (Fawwaz mulya rohim).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209C%20-%20Black%20Feast%20(Fawwaz%20mulya%20rohim).html"
+  },
+  {
+    "id": 9,
+    "timestamp": "8/22/2026 19:13:30",
+    "kelas": "9C",
+    "kelompok": "Nexus",
+    "ketua": "Elsha Fitriani",
+    "anggota": [
+      "Najla Azizah",
+      "Shinichi Agitya Raqilla",
+      "Yanuarius Ninendro Silfianus Doni Payong"
+    ],
+    "link": "https://pictoblox.page.link/PjmQB8vxzBbEBjwU9",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3 HTML5)",
+    "deskripsi": "monyet menangkap pisang\n(Catatan: iwan tidak membantu)",
+    "suggested_filename": "Kelas 9C - Nexus (Elsha Fitriani).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209C%20-%20Nexus%20(Elsha%20Fitriani).html"
+  },
+  {
+    "id": 10,
+    "timestamp": "8/21/2026 7:58:42",
+    "kelas": "9C",
+    "kelompok": "Dewan empat",
+    "ketua": "Naura Zahwa Aqhilla Al-Zhafirra",
+    "anggota": [
+      "Meisya Zaskia Putri",
+      "Muzzafir Harun Al Habsy",
+      "Muhammad Hafidz Farizi"
+    ],
+    "link": "https://scratch.mit.edu/projects/1369120226",
+    "platform": "scratch",
+    "scratch_id": "1369120226",
+    "status": "approved",
+    "status_note": "Proyek Scratch (disematkan langsung via iframe)",
+    "deskripsi": "Game yang saya buat bernama Bounce Ball. Game ini merupakan permainan sederhana yang menggunakan konsep bola memantul. Pemain mengontrol papan berwarna hijau yang berada di bagian bawah untuk memantulkan bola agar tidak jatuh. Saya menggunakan background bertema luar angkasa sebagai arena permainan. Saya juga menggunakan variabel speed untuk mengatur kecepatan bola dan Ball: y position untuk mengetahui posisi vertikal bola. Tujuan dari game ini adalah mempertahankan bola agar tetap berada di dalam arena selama mungkin.",
+    "suggested_filename": "Kelas 9C - Dewan empat (Naura Zahwa Aqhilla Al-Zhafirra).sb3",
+    "html_file": ""
+  },
+  {
+    "id": 11,
+    "timestamp": "8/21/2026 19:31:46",
+    "kelas": "9C",
+    "kelompok": "Clover Cafe: Food Drop",
+    "ketua": "Grace Mesya Riana",
+    "anggota": [
+      "Tasya Aisyah Maharani",
+      "Keiko Jillian love",
+      "Dedy Arlindo Thaumaet"
+    ],
+    "link": "https://pictoblox.page.link/onUk42EMH6Us2mou8",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "Game ini adalah game animasi yang mengajak player mengendalikan karakter Clover untuk memakan berbagai makanan yang jatuh dari langit-langit. Tapi, pemain harus berhati-hati karena beberapa benda juga akan ikut jatuh secara bersamaan dalam waktu tertentu.\n\nSetiap makanan yang berhasil dimakan akan menambah 1 poin pada skor pemain. Semakin banyak skor yang diperoleh, semakin tinggi pula kecepatan nya , sehingga tantangan dalam permainan akan bertambah susah. Player harus memiliki ketepatan dan kecepatan saat menggerakkan Clover agar hanya memakan makanan bukan benda.\n\nJika Clover secara tidak sengaja memakan benda yang bukan makanan, maka permainan akan langsung berakhir (Game Over). Tujuan utama permainan ini adalah memperoleh skor setinggi mungkin dengan menghindari benda-benda berbahaya yang jatuh.",
+    "suggested_filename": "Kelas 9C - Clover Cafe Food Drop (Grace Mesya Riana).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209C%20-%20Clover%20Cafe%20Food%20Drop%20(Grace%20Mesya%20Riana).html"
+  },
+  {
+    "id": 12,
+    "timestamp": "8/16/2026 18:20:59",
+    "kelas": "9D",
+    "kelompok": "Katek",
+    "ketua": "Muhammad putra mahkota",
+    "anggota": [
+      "Alika cahya dinanti",
+      "Muhammad rizky",
+      "Kelvin Bintang Rizky Alfaisal"
+    ],
+    "link": "https://pictoblox.page.link/WmqvMWBZGBNwhHes5",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "Game Tembak Pesawat Musuh (Space Shooter).\n\nCara Bermain:\n- Gerakkan pesawat ke kiri dan kanan untuk menghindari dan mengincar musuh.\n- Kontrol Gerak: Gunakan tombol Panah Kiri/Kanan (←/→) atau tombol A / D.\n- Kontrol Menembak: Tekan tombol SPASI, Panah Atas (↑), atau tombol W untuk menembakkan laser.\n- Tembak musuh hantu yang turun dari atas untuk mendapatkan poin skor!",
+    "suggested_filename": "Kelas 9D - Katek (Muhammad putra mahkota).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209D%20-%20Katek%20(Muhammad%20putra%20mahkota).html"
+  },
+  {
+    "id": 13,
+    "timestamp": "8/19/2026 14:53:35",
+    "kelas": "9D",
+    "kelompok": "Kelompok 1",
+    "ketua": "Muhammad Ramadhan Hidayatullah",
+    "anggota": [
+      "Dyandra Mustika.A",
+      "Azka Nauvalun.N",
+      "Ifan Fadilah"
+    ],
+    "link": "https://pictoblox.page.link/6nRrSMdBZaDcZrjR8",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "Game Space Invader (Tembak Musuh Luar Angkasa).\n\nCara Bermain:\n- Gerakkan pesawat ke kiri dan kanan untuk menghindari musuh dan membidik.\n- Kontrol Gerak: Tombol Panah Kiri/Kanan (←/→) atau tombol A / D.\n- Kontrol Menembak: Tekan tombol SPASI, Panah Atas (↑), atau tombol W.\n- Hancurkan musuh yang berjatuhan untuk mendapatkan poin skor!",
+    "suggested_filename": "Kelas 9D - Kelompok 1 (Muhammad Ramadhan Hidayatullah).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209D%20-%20Kelompok%201%20(Muhammad%20Ramadhan%20Hidayatullah).html"
+  },
+  {
+    "id": 14,
+    "timestamp": "8/21/2026 17:29:58",
+    "kelas": "9D",
+    "kelompok": "Cactch the fruit",
+    "ketua": "Muhammad faiz sanadi",
+    "anggota": [
+      "Norma apriliana",
+      "Muhammad alfarizky",
+      "Muhammad rafa maulana"
+    ],
+    "link": "https://pictoblox.page.link/etYS7NswKta7nvis6",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "*Catch the Fruit* adalah game sederhana di mana pemain harus menangkap buah yang jatuh dari atas menggunakan keranjang.\n\n*Cara main:*\n1.  Geser keranjang buat nangkep buah\n2.  Setiap buah yang ketangkep skor +1\n3.  Kalau buah jatuh ke tanah nyawa -1\n\nTujuan gamenya dapetin skor setinggi mungkin sebelum nyawa habis.\n\nGame ini seru buat ngelatih refleks dan fokus",
+    "suggested_filename": "Kelas 9D - Cactch the fruit (Muhammad faiz sanadi).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209D%20-%20Cactch%20the%20fruit%20(Muhammad%20faiz%20sanadi).html"
+  },
+  {
+    "id": 15,
+    "timestamp": "8/22/2026 13:27:12",
+    "kelas": "9D",
+    "kelompok": "solidarity",
+    "ketua": "Aurellia dwi putri r.",
+    "anggota": [
+      "merlin merlinda",
+      "annisa salsabila sofani",
+      "nuh afrie albar"
+    ],
+    "link": "https://canva.link/tjqq5izwlaff1mc",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3 HTML5)",
+    "deskripsi": "game perang tank 4D",
+    "suggested_filename": "Kelas 9D - solidarity (Aurellia dwi putri r.).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209D%20-%20solidarity%20(Aurellia%20dwi%20putri%20r.).html"
+  },
+  {
+    "id": 16,
+    "timestamp": "8/16/2026 17:22:21",
+    "kelas": "9E",
+    "kelompok": "Infinite Geometry",
+    "ketua": "Thalia Raisya Putri",
+    "anggota": [
+      "M. Adzam Azmi",
+      "Nhazwa Regina Hidayat",
+      "Syifaul Nur Jannah"
+    ],
+    "link": "https://pictoblox.page.link/jfmCmSfy4VNTUN8m8",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "Game yang saya buat adalah Clicker, Pak.\n\n- Clicker adalah game dengan mekanik simple nan cozy yang mana cocok untuk Saya selaku Ketua Kelompok yang masih sangat-sangat beginner didalam hal koding-mengkoding ini, menjadi salah satu alasan mengapa saya memilih game ini dan mengubah plan awal saya juga.\n\nMekaniknya seperti judulnya yaitu \"Clicker, atau pengklik\". Pemain harus mengklik satu item yang memang menjadi pusatnya untuk meng-gaining point dan mendapatkan item lainnya yang setiap point nya berbeda-beda. \n E.g. 10 point, 20 point, etc. \n\nLalu saya menggunakan mekanik \"Automatic points per second\" yang artinya Poin Otomatis Perdetik dimana bila pemain berhasil \"membeli\" satu item misalnya yang 10 point tadi, dia akan mendapatkan reward 1 point yang mana jelas memudahkan penambahan point. Begitu pula jika Pemain succesfully reach 20 point maka ia akan mendapatkan reward sebanyak 2 point sebagai gantinya. \n\nContoh, sebelum membeli item 10 point tadi, hitungan perdetiknya normal. Namun setelah membeli—seperti yang saya katakan sebelumnya bahwa reward dari item ini (10 point items) adalah 1 point—ia akan berubah menjadi lipatan dua secara otomatis. \n E. g. menjadi 2-4-6-8-10 hingga seterusnya. \n\nDan sistem ini sama untuk semua cookie yang ada, jika dapat reward 4 point maka akan menjadi lipatan empat. Begitu pula seterusnya. \n\nP. E. Game ini jelas tidak memiliki \"game over\" ya Pak karena bersifat infinite. (Dan karena nama kelompok saya memang awalnya Infinite Geometry, saya jadi terinspirasi bikin game yang memang infinite tanpa kalah. Jadi lah Clicker ini). \n\nTerima kasih banyak ≽^• ˕ • ྀི≼",
+    "suggested_filename": "Kelas 9E - Infinite Geometry (Thalia Raisya Putri).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209E%20-%20Infinite%20Geometry%20(Thalia%20Raisya%20Putri).html"
+  },
+  {
+    "id": 17,
+    "timestamp": "8/16/2026 18:52:22",
+    "kelas": "9E",
+    "kelompok": "game makers",
+    "ketua": "Karina melati Taradiva",
+    "anggota": [
+      "aji  ad'daaru baraqka akbar",
+      "siti kamila",
+      "afri Saputra"
+    ],
+    "link": "https://pictoblox.page.link/nMoM6knjTAhBFhSn8",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "judul : fruit catcher\ngame ini adalah game menangkap buah, jadi nanti ada tempat mangkok kecil yang hanya bisa digerakkan kekanan dan kiri saja untuk menangkap buah yang jatuh dari atas, setiap kamu berasil menangkap 1 buah km akan di berikan 1 poin, kamu memiliki tiga hati, jika kamu tidak dapat menangkap buah sebanyak 3 kali kamu akan kalah, game ini membantu seberapa cepat gerakan kalian, dan fokus kalian.",
+    "suggested_filename": "Kelas 9E - game makers (Karina melati Taradiva).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209E%20-%20game%20makers%20(Karina%20melati%20Taradiva).html"
+  },
+  {
+    "id": 18,
+    "timestamp": "8/19/2026 17:05:19",
+    "kelas": "9E",
+    "kelompok": "kreatif (keren dan aktif)",
+    "ketua": "Rizky Nur Syawal",
+    "anggota": [
+      "Karmila",
+      "Salsa Sakira",
+      "Zyifa Nur Fauziyah"
+    ],
+    "link": "https://pictoblox.ai/p/0HjDnpuLEIKysuhE7XyW",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3 HTML5)",
+    "deskripsi": "keterangan game \"tembak Monster\"\n\n• saat di awal kita di perlihat kan tombol, ada dua tombol yang atas start, yang di bawah credit to.\n1.star, jika kita meng klik start game akan mulai.\n2.credit to, jika kita meng klik credit to maka ada nama² kelompok yang membuat game tersebut.\n\n• ada beberapa sistem yang harus di ketahui pemain, agar bisa menggerakkan roket.\n1.agar roket naik kita harus klik \"W\"\n2.agar roket turun kita harus klik \"S\"\n3.agar roket maju kita harus klik \"D\"\n4.agar roket mundur kita harus klik     \"A\"\n5.saat menembak kita klik \"SPASI\" \n\n•untuk cara bermain nya sangat lah mudah, saat anda memulai game akan ada beberapa monster yang keluar, jika anda berhasil menembak monster dengan tepat anda akan mendapat kan satu skor, lalu ada bintang yang sangat jarang keluar, tetapi jika roket anda mengenai  bintang anda akan mendapat kan poin bintang dan +10skor dari game. ketika roket anda mengenai monster anda akan kalah/game over, tapi tenang saja karena anda bisa bermain kembali dengan cara meng klik \"restart\".",
+    "suggested_filename": "Kelas 9E - kreatif (keren dan aktif) (Rizky Nur Syawal).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209E%20-%20kreatif%20(keren%20dan%20aktif)%20(Rizky%20Nur%20Syawal).html"
+  },
+  {
+    "id": 19,
+    "timestamp": "8/22/2026 2:00:12",
+    "kelas": "9E",
+    "kelompok": "om botak",
+    "ketua": "Maulida mujalifah",
+    "anggota": [
+      "Agil Tegar Setiawan",
+      "Ridho Adha",
+      "M.Nur Bayu"
+    ],
+    "link": "https://pictoblox.page.link/D96CHvHWJr2tTbhN7",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "pemain mengendalikan wadah di bagian bawah dan bola akan muncul dari atas lalu jatuh ke bawa tujuan pemain adalah menggerakkan keranjang ke kanan dan ke kiri untuk menangkap bola",
+    "suggested_filename": "Kelas 9E - om botak (Maulida mujalifah).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209E%20-%20om%20botak%20(Maulida%20mujalifah).html"
+  },
+  {
+    "id": 20,
+    "timestamp": "8/21/2026 23:53:21",
+    "kelas": "9F",
+    "kelompok": "Eightventure",
+    "ketua": "Muhammad Reihan Pratama",
+    "anggota": [
+      "Wanda Muhammad riski",
+      "Naila nur Aisyah",
+      "Hana Khairunnisa",
+      "Yasay putri Megawati"
+    ],
+    "link": "https://pictoblox.page.link/b76VQbC9mAZHhDwP9",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "Assalamualaikum warahmatullahi wabarakatuh,Kita membuat game paper Io menggunakan pictoblox,game ini belum banyak penambahan tetapi sudah memungkinkan untuk dimainkan itu saja dari kami wassalamu'alaikum warahmatullahi wabarakatuh",
+    "suggested_filename": "Kelas 9F - Eightventure (Muhammad Reihan Pratama).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209F%20-%20Eightventure%20(Muhammad%20Reihan%20Pratama).html"
+  },
+  {
+    "id": 21,
+    "timestamp": "8/22/2026 8:04:18",
+    "kelas": "9F",
+    "kelompok": "basketball",
+    "ketua": "atikah tsurayya",
+    "anggota": [
+      "Hendry novianto",
+      "ananda aris septa armulya",
+      "Muhammad risky zansabil"
+    ],
+    "link": "https://pictoblox.page.link/L6XaCjTV5CDcvDX3A",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "Game Bola Basket Masuk Ring (Basketball Shootout).\n\nCara Bermain:\n- Bola akan otomatis bergerak ke kiri dan ke kanan.\n- Tepat saat bola sejajar dengan ring basket, tekan tombol **SPASI**, **Panah Atas (↑)**, tombol **W**, atau **Klik/Tap Layar** untuk menembak bola ke atas.\n- Jika bola masuk ke ring basket, skor bertambah +1 dan muncul Horeee Masukk!\n- Game bisa dimainkan terus-menerus untuk mencetak skor tertinggi!",
+    "suggested_filename": "Kelas 9F - basketball (atikah tsurayya).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209F%20-%20basketball%20(atikah%20tsurayya).html"
+  },
+  {
+    "id": 22,
+    "timestamp": "8/22/2026 11:30:57",
+    "kelas": "9F",
+    "kelompok": "Kelompok NAXUS",
+    "ketua": "Carisa Putri Anggriani",
+    "anggota": [
+      "Febrianti Mauliani",
+      "M. Azriel Fathurrahman",
+      "M. Noor Alfarisyi"
+    ],
+    "link": "https://pictoblox.page.link/jaXoNWtZMR6NtQnp7",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "Game penangkap buah yang berjatohan dari atas kemudian di tangkap dengan cara di gerakkan arah nya ke kanan dan kiri, jika berhasil menangkap buah maka akan mendapatkan skor.",
+    "suggested_filename": "Kelas 9F - Kelompok NAXUS (Carisa Putri Anggriani).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209F%20-%20Kelompok%20NAXUS%20(Carisa%20Putri%20Anggriani).html"
+  },
+  {
+    "id": 23,
+    "timestamp": "8/16/2026 15:46:37",
+    "kelas": "9G",
+    "kelompok": "Luminas",
+    "ketua": "Andhi Prayoga",
+    "anggota": [
+      "Helyatussyifa",
+      "Alena Juliani Shafira",
+      "Fikri Haidar Jawad",
+      "Andhi Prayoga (saya gatau pak ini double atau ngga, saya isi saja biar tidak salah.)"
+    ],
+    "link": "https://scratch.mit.edu/projects/1367609938",
+    "platform": "scratch",
+    "scratch_id": "1367609938",
+    "status": "approved",
+    "status_note": "Proyek Scratch (disematkan langsung via iframe)",
+    "deskripsi": "Sebuah bola pingpong yang dilemparkan dengan paddle hijau dan tidak boleh terkena garis merah di bawah, jika terkena, maka akan mengulang dari awal.",
+    "suggested_filename": "Kelas 9G - Luminas (Andhi Prayoga).sb3",
+    "html_file": ""
+  },
+  {
+    "id": 24,
+    "timestamp": "8/16/2026 19:27:25",
+    "kelas": "9G",
+    "kelompok": "Superstars",
+    "ketua": "Ramadhan putra soya",
+    "anggota": [
+      "Febrio ananda rahman",
+      "Muh.randi maulana",
+      "Muh.erfandi"
+    ],
+    "link": "https://scratch.mit.edu/projects/1367374237",
+    "platform": "scratch",
+    "scratch_id": "1367374237",
+    "status": "approved",
+    "status_note": "Proyek Scratch (disematkan langsung via iframe)",
+    "deskripsi": "game bola",
+    "suggested_filename": "Kelas 9G - Superstars (Ramadhan putra soya).sb3",
+    "html_file": ""
+  },
+  {
+    "id": 25,
+    "timestamp": "8/16/2026 17:07:17",
+    "kelas": "9H",
+    "kelompok": "smart people",
+    "ketua": "Edyn Alfaro",
+    "anggota": [
+      "siti nur awanah samudra",
+      "Ahmad idris",
+      "andikabismatulloh"
+    ],
+    "link": "https://scratch.mit.edu/projects/1367414525",
+    "platform": "scratch",
+    "scratch_id": "1367414525",
+    "status": "approved",
+    "status_note": "Proyek Scratch (disematkan langsung via iframe)",
+    "deskripsi": "game action 2d bertema zombi,dengan pemain harus bertahan hidup dari gempuran zombie selama mungkin menggunakan pistol,dan setiap zombie yang dibunuh dapat menambah skor",
+    "suggested_filename": "Kelas 9H - smart people (Edyn Alfaro).sb3",
+    "html_file": ""
+  },
+  {
+    "id": 26,
+    "timestamp": "8/16/2026 18:23:25",
+    "kelas": "9H",
+    "kelompok": "halloween team",
+    "ketua": "alamhaq tata pangeran",
+    "anggota": [
+      "ritduan mahendra",
+      "hafizah",
+      "meysha"
+    ],
+    "link": "https://pictoblox.page.link/m5AaWEmJqcNwi4W29",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "gobo berkostume halloween yang terjebak di kuburan tua dan di kejar oleh hantu \n\n(konsep utama) pemain harus mengontrol karakter utama agar tidak tertangkap oleh hantu yang terus mengejar\n\n(konsep kedua) pemain harus mengumpulkan bintang yg muncul secara acak di layar untuk menambah skor\n\n(konsep terakhir) game akan berakhir jika hantu berhasil menyentuh (touching) karakter utama, lalu layar akan menampilkan pesan game over di sertai efek suara menyeramkan",
+    "suggested_filename": "Kelas 9H - halloween team (alamhaq tata pangeran).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209H%20-%20halloween%20team%20(alamhaq%20tata%20pangeran).html"
+  },
+  {
+    "id": 27,
+    "timestamp": "8/18/2026 7:35:33",
+    "kelas": "9H",
+    "kelompok": "Perkumpulan Lelaki/wanita enggak jelas eksistensinya real",
+    "ketua": "marco antonio raharjo",
+    "anggota": [
+      "zalwa nurul istikharah ar",
+      "marco antonio roharjo",
+      "doni rohiman",
+      "aura aulia putri"
+    ],
+    "link": "https://pictoblox.page.link/urrnt446erK2a5Zs6",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "tentang burung yang menghindari rintangan seperti balok dari atas dan bawah dan ada ruang kecil agar burung tersebut dapat melewati rintangannya, rintangannya ada yang mudah dan susah",
+    "suggested_filename": "Kelas 9H - Perkumpulan Lelakiwanita enggak jelas eksistensinya real (marco antonio raharjo).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209H%20-%20Perkumpulan%20Lelakiwanita%20enggak%20jelas%20eksistensinya%20real%20(marco%20antonio%20raharjo).html"
+  },
+  {
+    "id": 28,
+    "timestamp": "8/20/2026 6:20:32",
+    "kelas": "9H",
+    "kelompok": "Kelompok game",
+    "ketua": "zalsa nurul istiqomah ar",
+    "anggota": [
+      "Muhammad Yusuf alfarizi",
+      "Asbi asalfath"
+    ],
+    "link": "https://pictoblox.page.link/NpamavjkgqK2pNzb7",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "jangkrik jalan jalan",
+    "suggested_filename": "Kelas 9H - Kelompok game (zalsa nurul istiqomah ar).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209H%20-%20Kelompok%20game%20(zalsa%20nurul%20istiqomah%20ar).html"
+  },
+  {
+    "id": 29,
+    "timestamp": "8/20/2026 22:05:23",
+    "kelas": "9H",
+    "kelompok": "Kelompok orang Have (jarab)",
+    "ketua": "Arva Pradita Faradian",
+    "anggota": [
+      "Arkesya Panca Al Gani",
+      "M.Zaqwan Aprilio",
+      "Sabrina Rabiyatul Nur H.",
+      "Setia Reva Anggreini S."
+    ],
+    "link": "https://pictoblox.page.link/ZQtyoV5nxAVZwV2a7",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "Hungry Shark adalah  game seru-seruan , atau hiu yang lapar game ini memilik skor dan nyawa. hiu laparan yang mencari mangsa untuk di makan dan bertahap hidup. mangsanya adalah ikan kecil",
+    "suggested_filename": "Kelas 9H - Kelompok orang Have (jarab) (Arva Pradita Faradian).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209H%20-%20Kelompok%20orang%20Have%20(jarab)%20(Arva%20Pradita%20Faradian).html"
+  },
+  {
+    "id": 30,
+    "timestamp": "8/21/2026 11:10:39",
+    "kelas": "9I",
+    "kelompok": "fortis",
+    "ketua": "Shelomita cinta",
+    "anggota": [
+      "aji",
+      "daffa",
+      "putri"
+    ],
+    "link": "https://pictoblox.page.link/mTdB3VbRHHuoSWYHA",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "game kucing mengejar tikus dan tikusnya harus menghindari kucing semakin banyak kucing yang di hindari makin banyak pula point yang di dapatkan",
+    "suggested_filename": "Kelas 9I - fortis (Shelomita cinta).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209I%20-%20fortis%20(Shelomita%20cinta).html"
+  },
+  {
+    "id": 31,
+    "timestamp": "8/21/2026 12:09:50",
+    "kelas": "9I",
+    "kelompok": "Tiki",
+    "ketua": "Aswaril Imran Azmain",
+    "anggota": [
+      "Dika Al Bukhori",
+      "Linda Wati",
+      "Maharany Nadiatul Ika Sauofiah"
+    ],
+    "link": "https://pictoblox.page.link/cX29UgFQAiZrLBZT6",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "Pecahkan balon",
+    "suggested_filename": "Kelas 9I - Tiki (Aswaril Imran Azmain).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209I%20-%20Tiki%20(Aswaril%20Imran%20Azmain).html"
+  },
+  {
+    "id": 32,
+    "timestamp": "8/21/2026 21:11:14",
+    "kelas": "9I",
+    "kelompok": "Lemon",
+    "ketua": "Putri Aisyah",
+    "anggota": [
+      "Anis Kartika",
+      "M. Raffa",
+      "M. Bintang"
+    ],
+    "link": "https://pictoblox.page.link/qCXUWR1HWBkBZrmP6",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "Game yang kami buat adalah Bouncing ball atau dalam bahasa Indonesia nya adalah bola memantul.\n\nMisi game ini harus menjaga bola agar tidak terkena laser merah yang ada di bawah hingga, jika terkena laser merah ada yang di bawah, maka kita akan kalah dan game berakhir. \n\nsetiap pantulan akan menghasilkan 1 score. dan kita harus mencapai 10 score agar bisa menenangkan game tersebut. \n\nCara memainkan game nya :\nBola harus di pantul menggunakan bantalan hijau yang sudah di sediakan.",
+    "suggested_filename": "Kelas 9I - Lemon (Putri Aisyah).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209I%20-%20Lemon%20(Putri%20Aisyah).html"
+  },
+  {
+    "id": 33,
+    "timestamp": "8/22/2026 10:34:18",
+    "kelas": "9I",
+    "kelompok": "meraih mimpi",
+    "ketua": "Ayutri Aprilia Jannah",
+    "anggota": [
+      "Chinta Dhevie Ayhu Dhara",
+      "Nizam Rasya M.",
+      "Muhammad Azzam M."
+    ],
+    "link": "https://pictoblox.page.link/SsBE13i1Qtenttcw9",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "game yang saya buat di pictoblox ini judulnya Space Shooter. jenis gamenya tembak tembakan luar angkasa, karakter yang kita mainkan untuk nembak dan menghindari musuh, peluru adalah objek yang keluar dari pesawat kita untuk ngancurin alien, musuh kita di game ini adalah alien yang muncul terus menerus dari atas layar. pesawat diatur agar bisa bergerak ke kiri dan kanan menggunakan tombol panah, setiap kita tekan tombol panas keatas peluru akan diclone.",
+    "suggested_filename": "Kelas 9I - meraih mimpi (Ayutri Aprilia Jannah).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209I%20-%20meraih%20mimpi%20(Ayutri%20Aprilia%20Jannah).html"
+  },
+  {
+    "id": 34,
+    "timestamp": "8/22/2026 18:23:15",
+    "kelas": "9A",
+    "kelompok": "Lamaru",
+    "ketua": "Zainal Fanani",
+    "anggota": [
+      "M. Raihan Utomo",
+      "Asyifa Rahmanadya",
+      "Alkayla Asyifa"
+    ],
+    "link": "https://pictoblox.page.link/8Cqd4SEGq3tMdJab6",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3 HTML5)",
+    "deskripsi": "Kami membuat sebuah game yang kami namakan space shooter tujuan sebuah game nya adalah menembak semua pesawat musuh dengan laser, hatii hatii!!! Darah mu bisa berkurang apabila ada pesawat yang tidak tertembak atau terlewat. Capai score 25 agar bisa menang, di game tersebut mempunyai level di mana setiap level bertambah 1 maka darah pesawat musuh akan semakin tebal jadi berhati hati lahh!!!! Capai skor terbaik mu dan selamatt bermainn",
+    "suggested_filename": "Kelas 9A - Lamaru (Zainal Fanani).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209A%20-%20Lamaru%20(Zainal%20Fanani).html"
+  },
+  {
+    "id": 35,
+    "timestamp": "8/23/2026 13:36:24",
+    "kelas": "9A",
+    "kelompok": "The golden Eagle",
+    "ketua": "Matthew jansen mintje",
+    "anggota": [
+      "Muhammad Edhel permana",
+      "Fidin khodari",
+      "Davin hafiz nugraha"
+    ],
+    "link": "https://pictoblox.page.link/amWDUibTWa4FPihm9",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3 HTML5)",
+    "deskripsi": "Game melewati rintangan dan mengumpulkan bintang untuk mencapai skor tertinggi",
+    "suggested_filename": "Kelas 9A - The golden Eagle (Matthew jansen mintje).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209A%20-%20The%20golden%20Eagle%20(Matthew%20jansen%20mintje).html"
+  },
+  {
+    "id": 36,
+    "timestamp": "8/22/2026 15:47:33",
+    "kelas": "9C",
+    "kelompok": "Dessert Rush",
+    "ketua": "Tania Shafa Rahmadhanie",
+    "anggota": [
+      "Dyva Kartika Sari Kurniawan",
+      "Aprilisya Rahma Adelia",
+      "Patricia Apriyanti Kartika Putri",
+      "Nikita Alya Sadini"
+    ],
+    "link": "https://scratch.mit.edu/projects/1370432563",
+    "platform": "scratch",
+    "scratch_id": "1370432563",
+    "status": "approved",
+    "status_note": "Proyek Scratch (disematkan langsung via iframe)",
+    "deskripsi": "kami membuat game tentang menjual dessert dengan sistem skor dan total waktu untuk melihat seberapa cepat pemain dapat mencapai skor 150, pemain harus memilih dessert sesuai dengan pesanan kemudian dessert akan diterima oleh driver dan diantar",
+    "suggested_filename": "Kelas 9C - Dessert Rush (Tania Shafa Rahmadhanie).sb3",
+    "html_file": ""
+  },
+  {
+    "id": 37,
+    "timestamp": "8/22/2026 18:55:39",
+    "kelas": "9E",
+    "kelompok": "ASEP (Amazing Student Engineering Project)",
+    "ketua": "Bryyan Triaditya Achmad",
+    "anggota": [
+      "Younna Aprilia",
+      "Aiesha Devika Chandani",
+      "Majidatul Latifah Khotijatul Kubro Masruri"
+    ],
+    "link": "https://scratch.mit.edu/projects/1367410435/",
+    "platform": "scratch",
+    "scratch_id": "1367410435",
+    "status": "approved",
+    "status_note": "Proyek Scratch (disematkan langsung via iframe)",
+    "deskripsi": "game luar angkasa tentang roket yang sedang melewati rintangan dengan cara menembak batu asteroid menggunakan laser, anda dapat menggerakan roket dengan tombol \"W\" untuk ke bergerak atas, tombol \"S\" untuk bergerak kebawah, tombol \"A\" untuk bergerak kekiri, dan tombol \"D\" untuk bergerak ke kanan. anda juga bisa menembakan laser dengan cara menekan klik kiri pada mouse",
+    "suggested_filename": "Kelas 9E - ASEP (Amazing Student Engineering Project) (Bryyan Triaditya Achmad).sb3",
+    "html_file": ""
+  },
+  {
+    "id": 38,
+    "timestamp": "8/23/2026 8:02:58",
+    "kelas": "9E",
+    "kelompok": "kelompok alfa",
+    "ketua": "Michiyo Andromeda Sabirina Cahyono Putri",
+    "anggota": [
+      "Najmah syifa aqillah",
+      "Dicka meinendra",
+      "Arfa fathurahman"
+    ],
+    "link": "https://pictoblox.ai/p/vASRUlMMlgSijVusaeVM",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3 HTML5)",
+    "deskripsi": "nama game: jump game, jika ada kepiting kita harus lompat dan jangan sampe kena",
+    "suggested_filename": "Kelas 9E - kelompok alfa (Michiyo Andromeda Sabirina Cahyono Putri).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209E%20-%20kelompok%20alfa%20(Michiyo%20Andromeda%20Sabirina%20Cahyono%20Putri).html"
+  },
+  {
+    "id": 39,
+    "timestamp": "8/22/2026 18:56:16",
+    "kelas": "9G",
+    "kelompok": "Bluewizard",
+    "ketua": "La Alif Nur Fadhilah",
+    "anggota": [
+      "La Alif Nur Fadhila",
+      "Alpin Ferdinand tarukallo",
+      "zirji zaidan"
+    ],
+    "link": "https://scratch.mit.edu/projects/1367349068",
+    "platform": "scratch",
+    "scratch_id": "1367349068",
+    "status": "approved",
+    "status_note": "Proyek Scratch (disematkan langsung via iframe)",
+    "deskripsi": "game flappy bird, game flappy bird adalah game burung yang terbang untuk melewati pipa pipa biar mendapatkan score.",
+    "suggested_filename": "Kelas 9G - Bluewizard (La Alif Nur Fadhilah).sb3",
+    "html_file": ""
+  },
+  {
+    "id": 40,
+    "timestamp": "8/23/2026 10:36:42",
+    "kelas": "9G",
+    "kelompok": "jenner queen",
+    "ketua": "Dedi sukri",
+    "anggota": [
+      "Nabila nurhasanah",
+      "Asyifa dewi lestari B",
+      "Silfa Al syakila"
+    ],
+    "link": "https://scratch.mit.edu/projects/1374283799",
+    "platform": "scratch",
+    "scratch_id": "1374283799",
+    "status": "approved",
+    "status_note": "Proyek Scratch (disematkan langsung via iframe)",
+    "deskripsi": "menangkap apel menggunakan bowl",
+    "suggested_filename": "Kelas 9G - jenner queen (Dedi sukri).sb3",
+    "html_file": ""
+  },
+  {
+    "id": 41,
+    "timestamp": "8/23/2026 2:43:33 PM",
+    "kelas": "9D",
+    "kelompok": "Kelompok 8",
+    "ketua": "Cahaya Andini",
+    "anggota": [
+      "M. Rezky Ramadan",
+      "Reyhan Taufik Hidayat",
+      "Hikmatu Nazwa"
+    ],
+    "link": "",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3)",
+    "deskripsi": "Game pemrograman visual Scratch/PictoBlox karya siswa Kelas 9D (Kelompok 8).",
+    "suggested_filename": "Kelas 9D - Kelompok 8 (Cahaya Andini).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209D%20-%20Kelompok%208%20(Cahaya%20Andini).html"
+  },
+  {
+    "id": 42,
+    "timestamp": "8/23/2026 2:47:28 PM",
+    "kelas": "9C",
+    "kelompok": "Above and beyond",
+    "ketua": "Aushara Kaylila",
+    "anggota": [
+      "Rizal aditiya",
+      "M Lorenzo",
+      "Kristianus Adiguna manuk",
+      "Gregorius Christian putra Niku hala"
+    ],
+    "link": "",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3)",
+    "deskripsi": "Game pemrograman visual Scratch/PictoBlox karya siswa Kelas 9C (Above and beyond).",
+    "suggested_filename": "Kelas 9C - Above and beyond (Aushara Kaylila).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209C%20-%20Above%20and%20beyond%20(Aushara%20Kaylila).html"
+  },
+  {
+    "id": 43,
+    "timestamp": "8/23/2026 2:48:24 PM",
+    "kelas": "9H",
+    "kelompok": "for students",
+    "ketua": "Risda Hasnawati",
+    "anggota": [
+      "Muhammad Nabil",
+      "Muhammad Rizky",
+      "Nanda Mey Sena"
+    ],
+    "link": "",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3)",
+    "deskripsi": "Game pemrograman visual Scratch/PictoBlox karya siswa Kelas 9H (for students).",
+    "suggested_filename": "Kelas 9H - for students (Risda Hasnawati).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209H%20-%20for%20students%20(Risda%20Hasnawati).html"
+  },
+  {
+    "id": 44,
+    "timestamp": "8/23/2026 2:50:07 PM",
+    "kelas": "9I",
+    "kelompok": "logic lab",
+    "ketua": "Aprilio Gumilang",
+    "anggota": [
+      "Nazwa Afifah Hanan",
+      "Syarifah Asifa Ba'bud",
+      "Afika Fatihqadilah"
+    ],
+    "link": "",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3)",
+    "deskripsi": "Game pemrograman visual Scratch/PictoBlox karya siswa Kelas 9I (logic lab).",
+    "suggested_filename": "Kelas 9I - logic lab (Aprilio Gumilang).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209I%20-%20logic%20lab%20(Aprilio%20Gumilang).html"
+  },
+  {
+    "id": 45,
+    "timestamp": "8/23/2026 2:50:51 PM",
+    "kelas": "9H",
+    "kelompok": "kelompok strawberry",
+    "ketua": "Shifa Clarinta Bilqis",
+    "anggota": [
+      "Al Auza Khaira",
+      "Aini Muti Jui Jayanti",
+      "Felina Nelly Labited"
+    ],
+    "link": "",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3)",
+    "deskripsi": "Game pemrograman visual Scratch/PictoBlox karya siswa Kelas 9H (kelompok strawberry).",
+    "suggested_filename": "Kelas 9H - kelompok strawberry (Shifa Clarinta Bilqis).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209H%20-%20kelompok%20strawberry%20(Shifa%20Clarinta%20Bilqis).html"
+  },
+  {
+    "id": 46,
+    "timestamp": "8/23/2026 2:53:05 PM",
+    "kelas": "9B",
+    "kelompok": "bubur di aduk (Kel 5)",
+    "ketua": "Aurel",
+    "anggota": [
+      "Rizky"
+    ],
+    "link": "",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3)",
+    "deskripsi": "Game pemrograman visual Scratch/PictoBlox karya siswa Kelas 9B (bubur di aduk (Kel 5)).",
+    "suggested_filename": "Kelas 9B - bubur di aduk (Kel 5) (Aurel).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209B%20-%20bubur%20di%20aduk%20(Kel%205)%20(Aurel).html"
+  },
+  {
+    "id": 47,
+    "timestamp": "8/23/2026 2:56:34 PM",
+    "kelas": "9H",
+    "kelompok": "bigbom",
+    "ketua": "nayla syafa mufida",
+    "anggota": [
+      "melita herawati",
+      "gusti zahira"
+    ],
+    "link": "",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3)",
+    "deskripsi": "Game pemrograman visual Scratch/PictoBlox karya siswa Kelas 9H (bigbom).",
+    "suggested_filename": "Kelas 9H - bigbom (nayla syafa mufida).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209H%20-%20bigbom%20(nayla%20syafa%20mufida).html"
+  },
+  {
+    "id": 48,
+    "timestamp": "8/23/2026 2:57:37 PM",
+    "kelas": "9F",
+    "kelompok": "smart generation",
+    "ketua": "Ananda Sarita Putri",
+    "anggota": [
+      "Fahma Aulia",
+      "Maura Zenia",
+      "Anugrah Hariansyah Saputra"
+    ],
+    "link": "",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3)",
+    "deskripsi": "Game pemrograman visual Scratch/PictoBlox karya siswa Kelas 9F (smart generation).",
+    "suggested_filename": "Kelas 9F - smart generation (Ananda Sarita Putri).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209F%20-%20smart%20generation%20(Ananda%20Sarita%20Putri).html"
+  },
+  {
+    "id": 49,
+    "timestamp": "8/23/2026 3:02:50 PM",
+    "kelas": "9D",
+    "kelompok": "cakrawala baru",
+    "ketua": "muhammad raffi rizaldi",
+    "anggota": [
+      "azqaela syafania usman",
+      "muhammad anugrah harit",
+      "Novi yanti"
+    ],
+    "link": "",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3)",
+    "deskripsi": "Judul Game: red Appel\nCara main: Langkah pertama nyalakan tombol on dan kalau sudah mau jatuh pencet mangkoknya baru dia bisa bergerak kanan atau kiri. Skornya terbatas bisa sampai 100.",
+    "suggested_filename": "Kelas 9D - cakrawala baru (muhammad raffi rizaldi).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209D%20-%20cakrawala%20baru%20(muhammad%20raffi%20rizaldi).html"
+  },
+  {
+    "id": 50,
+    "timestamp": "8/23/2026 3:15:31 PM",
+    "kelas": "9F",
+    "kelompok": "Mainframe",
+    "ketua": "Nugy Aprilio Irawan",
+    "anggota": [
+      "Dinda Ratu Suryani",
+      "Muhammad Nouval",
+      "Nur Septiani"
+    ],
+    "link": "",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3 HTML5)",
+    "deskripsi": "Game pemrograman visual Scratch/PictoBlox karya siswa Kelas 9F (Mainframe).",
+    "suggested_filename": "Kelas 9F - Mainframe (Nugy Aprilio Irawan).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209F%20-%20Mainframe%20(Nugy%20Aprilio%20Irawan).html"
+  },
+  {
+    "id": 51,
+    "timestamp": "8/23/2026 3:17:23 PM",
+    "kelas": "9A",
+    "kelompok": "Elmanuk",
+    "ketua": "Nadiva",
+    "anggota": [
+      "Jennifer Kathleen Kalompo",
+      "Alexandra Jovanka",
+      "Syadam Putra",
+      "Rehan achmad"
+    ],
+    "link": "https://pictoblox.page.link/7b5tiwyFqkTKZNhf8",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block",
+    "deskripsi": "Game pemrograman visual PictoBlox karya siswa Kelas 9A (Elmanuk).",
+    "suggested_filename": "Kelas 9A - Elmanuk (Nadiva).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209A%20-%20Elmanuk%20(Nadiva).html"
+  },
+  {
+    "id": 52,
+    "timestamp": "8/23/2026 3:20:14 PM",
+    "kelas": "9A",
+    "kelompok": "Tiki",
+    "ketua": "Nafeeza zhyan ghazyah",
+    "anggota": [
+      "Rasti ananda anatomi",
+      "Sarah aulia putri",
+      "Zaskia nur ramadhani"
+    ],
+    "link": "",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3 HTML5)",
+    "deskripsi": "Game yang kami buat adalah game luar angkasa, di game ini pemain harus menghindar dari benda langit di luar angkasa untuk mendapatkan poin.",
+    "suggested_filename": "Kelas 9A - Tiki (Nafeeza zhyan ghazyah).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209A%20-%20Tiki%20(Nafeeza%20zhyan%20ghazyah).html"
+  },
+  {
+    "id": 53,
+    "timestamp": "8/23/2026 3:22:52 PM",
+    "kelas": "9B",
+    "kelompok": "aidin spacemen",
+    "ketua": "M. Arya Nediyandi",
+    "anggota": [
+      "M. Junyar Aydin",
+      "Jeanuar Alvin K.",
+      "Devina Betaria S.",
+      "Ghiny Sakha K."
+    ],
+    "link": "",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3 HTML5)",
+    "deskripsi": "Game pemrograman visual Scratch/PictoBlox karya siswa Kelas 9B (aidin spacemen).",
+    "suggested_filename": "Kelas 9B - aidin spacemen (M. Arya Nediyandi).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209B%20-%20aidin%20spacemen%20(M.%20Arya%20Nediyandi).html"
+  },
+  {
+    "id": 54,
+    "timestamp": "8/23/2026 4:39:36 PM",
+    "kelas": "9G",
+    "kelompok": "paladin",
+    "ketua": "muhammad devky alvaro",
+    "anggota": [
+      "Muhammad Davin Dwi Maliqa",
+      "Muhammad zikry",
+      "M. jauhar ghifarri"
+    ],
+    "link": "",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3 HTML5)",
+    "deskripsi": "Game pemrograman visual Scratch/PictoBlox karya siswa Kelas 9G (paladin).",
+    "suggested_filename": "Kelas 9G - paladin (muhammad devky alvaro).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209G%20-%20paladin%20(muhammad%20devky%20alvaro).html"
+  },
+  {
+    "id": 55,
+    "timestamp": "8/25/2026 19:21:52",
+    "kelas": "9D",
+    "kelompok": "Kelompok 3",
+    "ketua": "Hasan",
+    "anggota": [
+      "Alvaro zhaky Azka pratama",
+      "Bayu Arya Sadewa",
+      "Muhammad revandi ramadhan"
+    ],
+    "link": "",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3 HTML5)",
+    "deskripsi": "Game pemrograman visual Scratch/PictoBlox karya siswa Kelas 9D (Kelompok 3).",
+    "suggested_filename": "Kelas 9D - Kelompok 3 (Hasan).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209D%20-%20Kelompok%203%20(Hasan).html"
+  },
+  {
+    "id": 56,
+    "timestamp": "8/25/2026 19:23:55",
+    "kelas": "9G",
+    "kelompok": "N.A.A.R.N",
+    "ketua": "Muhammad nanda triwiguna",
+    "anggota": [
+      "Abdullah",
+      "Muhammad afdal",
+      "ridho hermawan"
+    ],
+    "link": "",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3 HTML5)",
+    "deskripsi": "Game pemrograman visual Scratch/PictoBlox karya siswa Kelas 9G (N.A.A.R.N).",
+    "suggested_filename": "Kelas 9G - N.A.A.R.N (Muhammad nanda triwiguna).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209G%20-%20N.A.A.R.N%20(Muhammad%20nanda%20triwiguna).html"
+  },
+  {
+    "id": 57,
+    "timestamp": "8/25/2026 20:02:14",
+    "kelas": "9E",
+    "kelompok": "junior tim",
+    "ketua": "Rafi ramadhan",
+    "anggota": [
+      "Daniel bi riski",
+      "Muhammad Niftakul Rizal",
+      "Junior pamungkas"
+    ],
+    "link": "",
+    "platform": "pictoblox",
+    "scratch_id": "",
+    "status": "approved",
+    "status_note": "Proyek Pemrograman Visual Block (Offline SB3 HTML5)",
+    "deskripsi": "Game pemrograman visual Scratch/PictoBlox karya siswa Kelas 9E (junior tim).",
+    "suggested_filename": "Kelas 9E - junior tim (Rafi ramadhan).sb3",
+    "html_file": "kumpulan_game_html/Kelas%209E%20-%20junior%20tim%20(Rafi%20ramadhan).html"
+  }
+]
